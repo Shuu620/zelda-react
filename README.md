@@ -18,7 +18,7 @@
 [바로가기](https://shuugar.dothome.co.kr/zelda/#/)
 
 ## 📁 Repository
-[바로가기](레포주소)
+[바로가기](https://github.com/Shuu620/zelda-react)
 
 <br>
 
@@ -104,7 +104,7 @@ React Router를 활용해 부드러운 화면 전환이 가능하도록 구현�
 ## 🔗 Links
 
 - **Live Demo** : [https://shuugar.dothome.co.kr/zelda/#/](https://shuugar.dothome.co.kr/zelda/#/)
-- **GitHub** : [레포 바로가기](레포주소)
+- **GitHub** : [레포 바로가기](https://github.com/Shuu620/zelda-react)
 
 <br>
 
