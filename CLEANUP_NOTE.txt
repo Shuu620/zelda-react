@@ -1,0 +1,2 @@
+Removed for GitHub upload: .git/, build.zip, __MACOSX/, files starting with ._, and *.map source map files.
+Kept deployment files needed to render the site.
